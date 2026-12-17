@@ -1,0 +1,17 @@
+PySide6-Essentials==6.8.3
+shiboken6==6.8.3
+PyMuPDF==1.26.6
+lxml==6.2.1
+Pygments==2.21.0
+Send2Trash==2.2.0
+PyInstaller==6.22.3
+python-docx==1.2.0
+winrt-runtime==4.2.1
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231
+winrt-Windows.Globalization==4!10.0.28000.3231
+winrt-Windows.Graphics==4!10.0.28000.3231
+winrt-Windows.Graphics.Imaging==4!10.0.28000.3231
+winrt-Windows.Media.Ocr==4!10.0.28000.3231
+winrt-Windows.Storage==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231

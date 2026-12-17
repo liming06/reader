@@ -1,0 +1,8 @@
+work/venv/
+work/tmp/
+work/dist/
+work/build/
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
